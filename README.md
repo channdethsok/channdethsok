@@ -24,6 +24,8 @@ I am passionate about **machine learning, deep learning, and research-driven AI 
 </p>
 
 ## 📰 News
+- **June 2026** – Started as a **Data Scientist at FORVIA** and began a **CIFRE PhD at Université Paris Cité**
+
 - **Apr 2026** – Graduated from **Institut Polytechnique de Paris** with **Highest Honors**  
   *(Ceremony held at École Polytechnique)*
 
